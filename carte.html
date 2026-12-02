@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <!-- @include partials/head.html -->
+    <title>La carte · Le Jardin de Jasmine · Compiègne</title>
+    <meta name="description" content="La carte du Jardin de Jasmine à Compiègne : pâtisserie fine orientale, spécialités salées, crêpes, boissons et plateaux sur commande." />
+  </head>
+  <body data-page="carte">
+    <!-- @include partials/header.html -->
+
+    <main>
+      <section class="page-hero">
+        <img class="page-hero__bg" src="/images/hero.jpg" alt="" />
+        <div class="wrap page-hero__content">
+          <p class="kicker kicker--white">La carte</p>
+          <h1 class="page-hero__title">Notre carte</h1>
+          <p class="page-hero__text">
+            Tout est préparé dans notre cuisine. La vitrine évolue selon les
+            jours : demandez-nous les spécialités du moment.
+          </p>
+        </div>
+      </section>
+
+      <nav class="menu-nav" aria-label="Catégories de la carte">
+        <div class="wrap menu-nav__inner">
+          <a href="#patisserie">Pâtisserie</a>
+          <a href="#sale">Salé</a>
+          <a href="#crepes">Crêpes</a>
+          <a href="#boissons">Boissons</a>
+          <a href="#commandes">Sur commande</a>
+        </div>
+      </nav>
+
+      <!-- À COMPLÉTER : valider chaque produit avec le gérant.
+           Pour ajouter un prix : <span class="dish__price">2,50 €</span> juste après le <h3>. -->
+      <div class="carte">
+        <section class="cat" id="patisserie">
+          <div class="cat__media"><img src="/images/patisserie.jpg" alt="Plateaux de baklawa" loading="lazy" /></div>
+          <div class="cat__body">
+            <h2 class="cat__title">Pâtisserie fine orientale</h2>
+            <p class="cat__intro">Au miel, aux amandes, aux pistaches. À la pièce ou au plateau.</p>
+            <ul class="dishes">
+              <li class="dish"><h3>Baklawa pistache</h3><p>Feuilles fines, pistaches, sirop de miel</p></li>
+              <li class="dish"><h3>Baklawa noix</h3><p>Feuilles fines, noix, sirop parfumé</p></li>
+              <li class="dish"><h3>Cornes de gazelle</h3><p>Pâte d'amande à la fleur d'oranger</p></li>
+              <li class="dish"><h3>Makrout</h3><p>Semoule, pâte de dattes, trempé au miel</p></li>
+              <li class="dish"><h3>Griwech</h3><p>Pâte frite tressée, miel et sésame</p></li>
+              <li class="dish"><h3>Mchewek</h3><p>Biscuit moelleux aux amandes effilées</p></li>
+              <li class="dish"><h3>Dziriette</h3><p>Corolle de pâte fine garnie d'amandes</p></li>
+              <li class="dish"><h3>Ghribia</h3><p>Sablé fondant</p></li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="cat cat--reverse" id="sale">
+          <div class="cat__media"><img src="/images/sale.jpg" alt="Feuilleté aux épinards" loading="lazy" /></div>
+          <div class="cat__body">
+            <h2 class="cat__title">Salé</h2>
+            <p class="cat__intro">Pour le déjeuner, sur place ou à emporter.</p>
+            <ul class="dishes">
+              <li class="dish"><h3>Bourek viande</h3><p>Feuille de brick, viande hachée épicée</p></li>
+              <li class="dish"><h3>Bourek thon</h3><p>Feuille de brick, thon, œuf, persil</p></li>
+              <li class="dish"><h3>Pastilla au poulet</h3><p>Poulet, amandes, cannelle</p></li>
+              <li class="dish"><h3>Feuilletés</h3><p>Fromage, épinards ou thon</p></li>
+              <li class="dish"><h3>Msemen farci</h3><p>Galette feuilletée garnie</p></li>
+              <li class="dish"><h3>Plat du jour</h3><p>À découvrir en boutique</p></li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="cat" id="crepes">
+          <div class="cat__media"><img src="/images/crepes.jpg" alt="Crêpes aux amandes" loading="lazy" /></div>
+          <div class="cat__body">
+            <h2 class="cat__title">Crêpes</h2>
+            <p class="cat__intro">Préparées à la minute.</p>
+            <ul class="dishes">
+              <li class="dish"><h3>Crêpe sucre</h3><p>La simple, la meilleure</p></li>
+              <li class="dish"><h3>Crêpe chocolat</h3><p>Pâte à tartiner ou chocolat fondu</p></li>
+              <li class="dish"><h3>Crêpe miel amandes</h3><p>Miel et amandes grillées</p></li>
+              <li class="dish"><h3>Msemen</h3><p>Nature, miel ou beurre</p></li>
+              <li class="dish"><h3>Baghrir</h3><p>Crêpe aux mille trous, beurre et miel</p></li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="cat cat--reverse" id="boissons">
+          <div class="cat__media"><img src="/images/boissons.jpg" alt="Service à thé à la menthe" loading="lazy" /></div>
+          <div class="cat__body">
+            <h2 class="cat__title">Boissons</h2>
+            <p class="cat__intro">Chaudes et fraîches.</p>
+            <ul class="dishes">
+              <li class="dish"><h3>Thé à la menthe</h3><p>Menthe fraîche</p></li>
+              <li class="dish"><h3>Café</h3><p>Expresso, allongé, crème</p></li>
+              <li class="dish"><h3>Boissons fraîches</h3><p>Sodas, jus, eaux</p></li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="cat" id="commandes">
+          <div class="cat__media"><img src="/images/commandes.jpg" alt="Table de buffet garnie" loading="lazy" /></div>
+          <div class="cat__body">
+            <h2 class="cat__title">Sur commande</h2>
+            <p class="cat__intro">Merci de commander quelques jours à l'avance.</p>
+            <ul class="dishes">
+              <li class="dish"><h3>Plateau de pâtisseries</h3><p>Assortiment selon vos envies et le nombre d'invités</p></li>
+              <li class="dish"><h3>Plateau salé</h3><p>Bourek, feuilletés, mini-pastillas</p></li>
+              <li class="dish"><h3>Buffet traiteur</h3><p>Salé et sucré, pour vos réceptions. Sur devis.</p></li>
+            </ul>
+            <a href="contact.html" class="btn">Demander un devis</a>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <!-- @include partials/footer.html -->
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

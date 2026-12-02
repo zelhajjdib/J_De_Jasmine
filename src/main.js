@@ -1,44 +1,22 @@
-// Menu mobile
-const toggle = document.querySelector('.nav-toggle');
-const nav = document.querySelector('.nav');
-
-toggle.addEventListener('click', () => {
-  const open = nav.classList.toggle('is-open');
-  toggle.classList.toggle('is-open', open);
-  toggle.setAttribute('aria-expanded', String(open));
+// Lien actif dans la navigation
+const page = document.body.dataset.page;
+document.querySelectorAll(`[data-nav="${page}"]`).forEach((a) => {
+  a.classList.add('is-active');
+  a.setAttribute('aria-current', 'page');
 });
 
-nav.querySelectorAll('a').forEach((link) =>
-  link.addEventListener('click', () => {
-    nav.classList.remove('is-open');
-    toggle.classList.remove('is-open');
-    toggle.setAttribute('aria-expanded', 'false');
-  })
-);
+// Menu mobile
+const toggle = document.querySelector('.header__toggle');
+const nav = document.getElementById('nav');
 
-// Ombre de l'en-tête au scroll
-const header = document.querySelector('.header');
-const onScroll = () => header.classList.toggle('is-scrolled', window.scrollY > 8);
-onScroll();
-window.addEventListener('scroll', onScroll, { passive: true });
+const setOpen = (open) => {
+  nav.classList.toggle('is-open', open);
+  toggle.setAttribute('aria-expanded', String(open));
+  toggle.textContent = open ? 'Fermer' : 'Menu';
+};
+toggle.addEventListener('click', () => setOpen(!nav.classList.contains('is-open')));
 
-// Apparition douce des blocs
-const reveals = document.querySelectorAll('.reveal');
-if ('IntersectionObserver' in window) {
-  const io = new IntersectionObserver(
-    (entries) =>
-      entries.forEach((e) => {
-        if (e.isIntersecting) {
-          e.target.classList.add('is-visible');
-          io.unobserve(e.target);
-        }
-      }),
-    { threshold: 0.12 }
-  );
-  reveals.forEach((el) => io.observe(el));
-} else {
-  reveals.forEach((el) => el.classList.add('is-visible'));
-}
-
-// Année du footer
-document.getElementById('year').textContent = new Date().getFullYear();
+// Année du pied de page
+document.querySelectorAll('[data-year]').forEach((el) => {
+  el.textContent = new Date().getFullYear();
+});

@@ -1,268 +1,130 @@
 <!doctype html>
 <html lang="fr">
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Le Jardin de Jasmine — Traiteur · Pâtisserie fine orientale · Crêpes · Compiègne</title>
-    <meta name="description" content="Le Jardin de Jasmine, rue Solférino à Compiègne : traiteur, pâtisserie fine orientale et crêpes. Sur place, à emporter et buffets pour vos événements." />
-    <meta name="theme-color" content="#13884A" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-
-    <meta property="og:title" content="Le Jardin de Jasmine — Compiègne" />
-    <meta property="og:description" content="Traiteur · Pâtisserie fine orientale · Crêpes, rue Solférino à Compiègne." />
-    <meta property="og:type" content="website" />
-
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="/src/style.css" />
+    <!-- @include partials/head.html -->
+    <title>Le Jardin de Jasmine · Traiteur, pâtisserie fine orientale, crêpes · Compiègne</title>
+    <meta name="description" content="Le Jardin de Jasmine, rue Solférino à Compiègne. Traiteur, pâtisserie fine orientale et crêpes. Sur place, à emporter, buffets sur commande." />
   </head>
-  <body>
-    <!-- ============ EN-TÊTE ============ -->
-    <header class="header" id="top">
-      <div class="container header__inner">
-        <a href="#top" class="brand" aria-label="Le Jardin de Jasmine — accueil">
-          <span class="brand__mark" aria-hidden="true">
-            <svg viewBox="0 0 64 64"><g transform="translate(32 32)" fill="currentColor"><ellipse rx="6" ry="14" transform="translate(0 -10)"/><ellipse rx="6" ry="14" transform="rotate(72) translate(0 -10)"/><ellipse rx="6" ry="14" transform="rotate(144) translate(0 -10)"/><ellipse rx="6" ry="14" transform="rotate(216) translate(0 -10)"/><ellipse rx="6" ry="14" transform="rotate(288) translate(0 -10)"/></g><circle cx="32" cy="32" r="4.5" fill="var(--gold)"/></svg>
-          </span>
-          <span class="brand__name">Le Jardin de Jasmine</span>
-        </a>
-
-        <button class="nav-toggle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav">
-          <span></span><span></span><span></span>
-        </button>
-
-        <nav class="nav" id="nav">
-          <a href="#maison">La maison</a>
-          <a href="#carte">Notre carte</a>
-          <a href="#traiteur">Traiteur</a>
-          <a href="#infos">Infos pratiques</a>
-          <a href="#contact" class="btn btn--small">Nous contacter</a>
-        </nav>
-      </div>
-    </header>
+  <body data-page="accueil">
+    <!-- @include partials/header.html -->
 
     <main>
-      <!-- ============ HERO ============ -->
+      <!-- ===== Accueil : photo plein cadre, titre aligné en bas à gauche ===== -->
       <section class="hero">
-        <div class="container hero__inner">
-          <p class="eyebrow eyebrow--light">Compiègne · Rue Solférino</p>
-          <h1 class="hero__title">Le Jardin<br />de Jasmine</h1>
-          <p class="hero__tagline">
-            <span>Traiteur</span><span class="dot">·</span><span>Pâtisserie fine orientale</span><span class="dot">·</span><span>Crêpes</span>
-          </p>
-          <p class="hero__lead">
-            Des spécialités orientales sucrées et salées, préparées avec soin,
-            à déguster sur place, à emporter ou à partager lors de vos événements.
-          </p>
-          <div class="hero__actions">
-            <a href="#carte" class="btn btn--light">Découvrir la carte</a>
-            <a href="#traiteur" class="btn btn--ghost">Commander un buffet</a>
+        <img class="hero__bg" src="/images/hero.jpg" alt="" fetchpriority="high" />
+        <div class="wrap hero__inner">
+          <div class="hero__main">
+            <p class="hero__eyebrow">Traiteur · Pâtisserie fine orientale · Crêpes</p>
+            <h1 class="hero__title">Le Jardin<br /><em>de</em> Jasmine</h1>
+            <div class="hero__actions">
+              <a href="carte.html" class="btn btn--white">Découvrir la carte</a>
+              <a href="contact.html" class="arrow-link arrow-link--white">Nous trouver</a>
+            </div>
           </div>
+          <dl class="hero__facts">
+            <div><dt>Adresse</dt><dd>Rue Solférino, Compiègne</dd></div>
+            <div><dt>Sur place</dt><dd>&amp; à emporter</dd></div>
+            <div><dt>Traiteur</dt><dd>Sur commande</dd></div>
+          </dl>
         </div>
-        <div class="hero__band" aria-hidden="true"></div>
       </section>
 
-      <!-- ============ LA MAISON ============ -->
-      <section class="section" id="maison">
-        <div class="container split">
-          <div class="split__text reveal">
-            <p class="eyebrow">La maison</p>
-            <h2 class="title">Le goût de l'Orient, au cœur de Compiègne</h2>
-            <p>
-              Au Jardin de Jasmine, on prend le temps de bien faire : pâtisseries
-              fines au miel et aux fruits secs, spécialités salées, crêpes
-              préparées à la minute. Une vitrine généreuse, un accueil chaleureux
-              et des recettes qui sentent bon la maison.
+      <!-- ===== Manifeste ===== -->
+      <section class="section">
+        <div class="wrap manifesto">
+          <p class="kicker">La maison</p>
+          <div>
+            <p class="manifesto__text">
+              Des pâtisseries fines au miel et aux amandes, des bricks dorées,
+              des crêpes faites à la minute. <em>Une vitrine qui se remplit
+              chaque matin,</em> au cœur de Compiègne.
             </p>
-            <p>
-              Que ce soit pour une pause gourmande, un déjeuner rapide ou un
-              buffet pour vos invités, nous vous recevons rue Solférino, à deux
-              pas du centre-ville.
-            </p>
+            <a href="notre-histoire.html" class="arrow-link">Notre histoire</a>
           </div>
-          <ul class="features reveal">
-            <li class="feature">
-              <span class="feature__icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24"><path d="M12 3c-3 4-6 6-6 10a6 6 0 0 0 12 0c0-4-3-6-6-10z"/></svg>
-              </span>
-              <div>
-                <h3>Fait maison</h3>
-                <p>Des recettes préparées chaque jour, avec des produits choisis.</p>
+        </div>
+      </section>
+
+      <!-- ===== Galerie des spécialités ===== -->
+      <section class="section section--flush">
+        <div class="wrap">
+          <div class="gallery">
+            <a href="carte.html#patisserie" class="gallery__item gallery__item--big">
+              <div class="gallery__img"><img src="/images/patisserie.jpg" alt="Plateaux de baklawa" loading="lazy" /></div>
+              <div class="gallery__caption">
+                <h2>Pâtisserie orientale</h2>
+                <p>Baklawa, cornes de gazelle, makrout</p>
               </div>
-            </li>
-            <li class="feature">
-              <span class="feature__icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24"><path d="M4 10h16l-1.5 9h-13zM8 10V7a4 4 0 0 1 8 0v3"/></svg>
-              </span>
-              <div>
-                <h3>Sur place ou à emporter</h3>
-                <p>Une pause gourmande en boutique, ou un plateau à partager chez vous.</p>
+            </a>
+            <a href="carte.html#sale" class="gallery__item">
+              <div class="gallery__img"><img src="/images/sale.jpg" alt="Feuilleté aux épinards" loading="lazy" /></div>
+              <div class="gallery__caption">
+                <h2>Salé</h2>
+                <p>Bourek, pastilla, feuilletés</p>
               </div>
-            </li>
-            <li class="feature">
-              <span class="feature__icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24"><path d="M3 20h18M5 20v-5a7 7 0 0 1 14 0v5M12 8V5M10 5h4"/></svg>
-              </span>
-              <div>
-                <h3>Traiteur & événements</h3>
-                <p>Buffets salés et sucrés pour mariages, fêtes et réceptions.</p>
+            </a>
+            <a href="carte.html#crepes" class="gallery__item">
+              <div class="gallery__img"><img src="/images/crepes.jpg" alt="Crêpes aux amandes" loading="lazy" /></div>
+              <div class="gallery__caption">
+                <h2>Crêpes</h2>
+                <p>Sucrées, msemen, baghrir</p>
               </div>
-            </li>
+            </a>
+          </div>
+          <p class="gallery__more"><a href="carte.html" class="arrow-link">Voir toute la carte</a></p>
+        </div>
+      </section>
+
+      <!-- ===== Traiteur : bloc vert, photo à bord perdu ===== -->
+      <section class="feature">
+        <div class="feature__media">
+          <img src="/images/commandes.jpg" alt="Table de buffet garnie de plats orientaux" loading="lazy" />
+        </div>
+        <div class="feature__body">
+          <p class="kicker kicker--white">Service traiteur</p>
+          <h2 class="h2 h2--white">Un buffet oriental <em>pour vos grandes occasions</em></h2>
+          <p>
+            Mariages, fiançailles, anniversaires, réceptions d'entreprise :
+            nous composons avec vous un buffet salé et sucré, selon le nombre
+            d'invités et votre budget.
+          </p>
+          <ul class="feature__list">
+            <li>Plateaux de pâtisseries</li>
+            <li>Pièces salées</li>
+            <li>Buffets complets sur devis</li>
           </ul>
+          <a href="contact.html" class="btn btn--white">Demander un devis</a>
         </div>
       </section>
 
-      <!-- ============ CARTE ============ -->
-      <!-- À COMPLÉTER : ajuster les produits (et éventuellement ajouter les prix) avec le gérant. -->
-      <section class="section section--tint" id="carte">
-        <div class="container">
-          <div class="section__head reveal">
-            <p class="eyebrow">Notre carte</p>
-            <h2 class="title">Sucré, salé, et tout ce qu'il y a entre les deux</h2>
-            <p class="section__intro">Un aperçu de nos spécialités. La vitrine évolue au fil des jours — passez nous voir !</p>
-          </div>
-
-          <div class="cards">
-            <article class="card reveal">
-              <div class="card__top">
-                <span class="card__num">01</span>
-                <h3>Pâtisserie fine orientale</h3>
+      <!-- ===== Infos pratiques ===== -->
+      <section class="section">
+        <div class="wrap">
+          <div class="visit">
+            <h2 class="h2">Passez nous <em>voir</em></h2>
+            <div class="visit__cols">
+              <div>
+                <p class="kicker">Adresse</p>
+                <!-- À VÉRIFIER : 12 ou 15 rue Solférino -->
+                <p>Rue Solférino<br />60200 Compiègne</p>
               </div>
-              <ul class="list">
-                <li>Baklawa aux pistaches et aux noix</li>
-                <li>Cornes de gazelle</li>
-                <li>Makrout au miel</li>
-                <li>Assortiments et plateaux à offrir</li>
-              </ul>
-            </article>
-
-            <article class="card reveal">
-              <div class="card__top">
-                <span class="card__num">02</span>
-                <h3>Salé</h3>
+              <div>
+                <p class="kicker">Horaires</p>
+                <!-- À COMPLÉTER -->
+                <p>Du … au …<br />de …h à …h</p>
               </div>
-              <ul class="list">
-                <li>Bricks et bourek</li>
-                <li>Pastilla</li>
-                <li>Feuilletés et mini-pièces salées</li>
-                <li>Plats du jour</li>
-              </ul>
-            </article>
-
-            <article class="card reveal">
-              <div class="card__top">
-                <span class="card__num">03</span>
-                <h3>Crêpes</h3>
+              <div>
+                <p class="kicker">Téléphone</p>
+                <!-- À COMPLÉTER -->
+                <p><a href="tel:+33000000000">00 00 00 00 00</a></p>
               </div>
-              <ul class="list">
-                <li>Crêpes sucrées à la minute</li>
-                <li>Msemen et crêpes orientales</li>
-                <li>Garnitures gourmandes</li>
-                <li>Boissons chaudes et fraîches</li>
-              </ul>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <!-- ============ TRAITEUR ============ -->
-      <section class="section" id="traiteur">
-        <div class="container">
-          <div class="cta-block reveal">
-            <div class="cta-block__text">
-              <p class="eyebrow eyebrow--light">Service traiteur</p>
-              <h2 class="title title--light">Un buffet oriental pour vos événements</h2>
-              <p>
-                Mariages, anniversaires, fêtes de famille, réceptions d'entreprise :
-                nous composons avec vous un buffet salé et sucré à la mesure de votre
-                événement. Plateaux de pâtisseries, pièces salées, assortiments sur
-                mesure.
-              </p>
-              <ul class="checks">
-                <li>Devis personnalisé et gratuit</li>
-                <li>Formules adaptées au nombre d'invités</li>
-                <li>Retrait en boutique</li>
-              </ul>
             </div>
-            <div class="cta-block__action">
-              <a href="#contact" class="btn btn--light">Demander un devis</a>
-              <p class="small">Pensez à commander quelques jours à l'avance.</p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- ============ INFOS PRATIQUES ============ -->
-      <section class="section section--tint" id="infos">
-        <div class="container infos">
-          <div class="infos__col reveal">
-            <p class="eyebrow">Infos pratiques</p>
-            <h2 class="title">Nous trouver</h2>
-
-            <div class="info">
-              <h3>Adresse</h3>
-              <!-- À VÉRIFIER : numéro exact (12 ou 15 rue Solférino selon les sources) -->
-              <p>Rue Solférino<br />60200 Compiègne</p>
-              <a class="link" href="https://www.google.com/maps/search/?api=1&query=Le+Jardin+de+Jasmine+rue+Solf%C3%A9rino+Compi%C3%A8gne" target="_blank" rel="noopener">Itinéraire Google Maps →</a>
-            </div>
-
-            <div class="info">
-              <h3>Horaires</h3>
-              <!-- À COMPLÉTER : horaires réels -->
-              <table class="hours">
-                <tbody>
-                  <tr><th>Lundi</th><td>—</td></tr>
-                  <tr><th>Mardi</th><td>—</td></tr>
-                  <tr><th>Mercredi</th><td>—</td></tr>
-                  <tr><th>Jeudi</th><td>—</td></tr>
-                  <tr><th>Vendredi</th><td>—</td></tr>
-                  <tr><th>Samedi</th><td>—</td></tr>
-                  <tr><th>Dimanche</th><td>—</td></tr>
-                </tbody>
-              </table>
-            </div>
-          </div>
-
-          <div class="map reveal">
-            <iframe
-              title="Plan d'accès — Le Jardin de Jasmine, rue Solférino, Compiègne"
-              src="https://www.google.com/maps?q=Le+Jardin+de+Jasmine,+rue+Solf%C3%A9rino,+60200+Compi%C3%A8gne&output=embed"
-              loading="lazy"
-              referrerpolicy="no-referrer-when-downgrade"></iframe>
-          </div>
-        </div>
-      </section>
-
-      <!-- ============ CONTACT ============ -->
-      <section class="section" id="contact">
-        <div class="container contact reveal">
-          <p class="eyebrow">Contact</p>
-          <h2 class="title">Une question, une commande ?</h2>
-          <p class="section__intro">Appelez-nous ou passez directement en boutique, nous serons ravis de vous conseiller.</p>
-          <div class="contact__actions">
-            <!-- À COMPLÉTER : remplacer par le vrai numéro (format tel:+33XXXXXXXXX) -->
-            <a href="tel:+33000000000" class="btn">Appeler la boutique</a>
-            <a href="https://www.tiktok.com/@lejardindejasmine" class="btn btn--outline" target="_blank" rel="noopener">Suivre sur TikTok</a>
+            <a href="contact.html" class="arrow-link">Plan &amp; accès</a>
           </div>
         </div>
       </section>
     </main>
 
-    <!-- ============ PIED DE PAGE ============ -->
-    <footer class="footer">
-      <div class="container footer__inner">
-        <div>
-          <p class="footer__brand">Le Jardin de Jasmine</p>
-          <p class="footer__tag">Traiteur · Pâtisserie fine orientale · Crêpes</p>
-        </div>
-        <div class="footer__meta">
-          <p>Rue Solférino, 60200 Compiègne</p>
-          <p>© <span id="year"></span> Le Jardin de Jasmine</p>
-        </div>
-      </div>
-    </footer>
-
+    <!-- @include partials/footer.html -->
     <script type="module" src="/src/main.js"></script>
   </body>
 </html>
